@@ -6,7 +6,6 @@ Pelle Kallesson, 14 år gammal, bor i fisksätra och går just nu på Fisksätra
 
 Scenarios:
 
-Kalle Pellesson vill byta skola och går in på fisksätras högstadieskola och letar efter mer information om skolan. Han klickar på ”Om Oss” och hittar där massa information om skolan. Han backar och klickar på "Kontakta Oss" för att se hur han kan kontakta skolan.
+Kalle Pellesson vill byta skola och går in på fisksätras högstadieskola och letar efter mer information om skolan. Han klickar på ”Om Oss” och hittar där massa information om skolan. Han backar sedan igen och klickar på "Personal" för att få veta mer om lärarna på skolan.
 
-Pelle Kallesson vill kolla upp när hans svenskalektion börjar imorgon bitti så han går in på skolans hemsida och söker efter ”schema” och väljer sin klass i listan av olika klasser.
-Han ler nöjt när schemat visas och han ser att han har en sovmorgon imorgon. Pelle klickar snabbt på hemknappen för att se om det har hänt något nytt genom att snegla ner på "aktuellt" rutan. Han ser samtidigt i matesedelrutan att det är fisk imorgon och hans leende ändras snabbt till en mer besviken, dyster min.
+Klockan är 7.00 på morgonen. Pelle Kallesson känner sig väldigt trött, han bestämmer sig för att kolla upp vad det blir för lunch i skolan idag. Han går in på startsidan och ser att det blir fisk till lunch. Med en besviken min klickar han på "Kontakta Oss" och tittar upp telefonnumret för sjukanmälan och börjar långsamt slå in siffrorna...
