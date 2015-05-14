@@ -1,0 +1,1 @@
+Jag valde ett monokromatiskt färgstema och jag valde en färger som lutade åt det blåa hållet för jag tycker att det är en vänlig färg som passar in i en skolmiljö.![](file:///Users/william.carlstrom/Desktop/Screen%20Shot%202015-03-19%20at%2014.00.25.png)
